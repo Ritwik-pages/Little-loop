@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -76,10 +75,10 @@ class="product-img">
 <img src="./file_000000004a20824684aaf81662c55b86.webp"
      alt="Pattern bracelet"
      class="product-img">
-<h3>Smiley Loops</h3>
+<h3>Pattern bracelet</h3>
 <p>Happy little designs</p>
 <p class="price">₹69</p>
-<button onclick="choose('Smiley Loops',69)">Order Now</button>
+<button onclick="choose('Pattern bracelet',69)">Order Now</button>
 </div>
 <div class="card">
 <img src="./1795695408979.png" 
