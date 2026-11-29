@@ -73,7 +73,7 @@ class="product-img">
 <button onclick="choose('Rubberband bracelet',59)">Order Now</button>
 </div>
 <div class="card">
-<img src="./"
+<img src="./file_000000004a20824684aaf81662c55b86.webp"
      alt="Pattern bracelet"
      class="product-img">
 <h3>Smiley Loops</h3>
