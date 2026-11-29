@@ -70,10 +70,12 @@ class="product-img">
 <h3>Rubberband bracelet</h3>
 <p>Bright and funky bracelets</p>
 <p class="price">₹59</p>
-<button onclick="choose('Neon Vibes',59)">Order Now</button>
+<button onclick="choose('Rubberband bracelet',59)">Order Now</button>
 </div>
 <div class="card">
-<div class="emoji">😊</div>
+<img src="./"
+     alt="Pattern bracelet"
+     class="product-img">
 <h3>Smiley Loops</h3>
 <p>Happy little designs</p>
 <p class="price">₹69</p>
